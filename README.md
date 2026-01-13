@@ -1,36 +1,31 @@
-# 👋 Hi, I'm Guilherme Fernandes
+# Guilherme Rocha
 
-Senior SQL-focused data professional with **5+ years of experience** designing, optimizing, and maintaining complex database solutions in enterprise environments.
+Senior SQL Developer and Database Engineer with 5+ years of experience working with
+SQL Server and Oracle in business-critical environments.
 
-My core expertise is **advanced SQL development**, working hands-on with complex queries, stored procedures, functions, triggers, and data validation for business‑critical systems.
+## 👨‍💻 What I Do
+- Design, optimize, and maintain complex SQL queries, stored procedures, and reports
+- Lead end-to-end database initiatives focused on performance, availability, and cost efficiency
+- Architect and operate database environments on AWS (EC2-based architectures)
+- Support ERP systems and high-volume transactional workloads
 
-I currently work as an **IT Department Manager**, where I combine leadership responsibilities with deep technical involvement in database engineering, data integrity, and system performance. I am actively expanding my skill set toward **cloud-based data architectures (AWS)** and modern data engineering practices.
+## 🚀 Key Achievements
+- Reduced infrastructure and hardware costs by **40–60%** through database and cloud optimization
+- Improved system availability from **~70% to 95%** in a production AWS environment
+- Delivered **20+ database and performance initiatives** impacting finance, logistics, and sales operations
 
----
+## 🧰 Tech Stack
+- **Databases:** SQL Server, Oracle
+- **Languages:** SQL, T-SQL, PL/SQL
+- **Cloud:** AWS (EC2), Private Cloud (TOTVS)
+- **Data Engineering:** Performance tuning, query optimization, migrations, data integrity
+- **IaC:** Terraform (learning and labs)
 
-## 🧠 Core Skills
+## 📚 Currently Learning
+- Infrastructure as Code with Terraform
+- AWS best practices for high availability and cost optimization
+- Modern data engineering architectures
 
-* Advanced SQL (complex queries, CTEs, window functions)
-* Stored Procedures, Functions & Triggers
-* Database Performance Tuning & Optimization
-* Data Modeling & Data Quality
-* Oracle & SQL Server
-* Business-driven data solutions
-* Cloud fundamentals (AWS – in progress)
-
----
-
-
-## 🌍 Career Focus
-
-* Senior SQL / Database Engineer roles
-* SQL-heavy Data Analyst / Analytics Engineer positions
-* Remote international opportunities
-
----
-
-## 📫 Let's Connect
-
-* **LinkedIn:** (https://www.linkedin.com/in/guilherme-fernandes-83b958196/)
-
-I enjoy working on data problems that require **precision, performance, and real business impact**.
+## 🌍 Open To
+International remote opportunities as a **Senior SQL Developer / Database Engineer**
+focused on scalable and reliable data platforms.
