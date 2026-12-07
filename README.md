@@ -1,31 +1,41 @@
-# Guilherme Rocha
+# Hi, I'm Guilherme 👋
 
-Senior SQL Developer and Database Engineer with 5+ years of experience working with
-SQL Server and Oracle in business-critical environments.
+**Data & AI Engineer** · Oracle · SQL Server · PostgreSQL · LLM agents & automation · AWS
+📍 Brazil (UTC-3) · open to remote work (contractor or full-time)
 
-## 👨‍💻 What I Do
-- Design, optimize, and maintain complex SQL queries, stored procedures, and reports
-- Lead end-to-end database initiatives focused on performance, availability, and cost efficiency
-- Architect and operate database environments on AWS (EC2-based architectures)
-- Support ERP systems and high-volume transactional workloads
+I build reliable data platforms and AI-powered automation for companies that run on complex ERPs.
+For 6+ years I've owned the data layer of a multi-branch distributor running an Oracle-based ERP: performance
+tuning, cloud migrations, and the bots, dashboards and AI tooling the IT team uses every day.
 
-## 🚀 Key Achievements
-- Reduced infrastructure and hardware costs by **40–60%** through database and cloud optimization
-- Improved system availability from **~70% to 95%** in a production AWS environment
-- Delivered **20+ database and performance initiatives** impacting finance, logistics, and sales operations
+## What I've delivered
 
-## 🧰 Tech Stack
-- **Databases:** SQL Server, Oracle
-- **Languages:** SQL, T-SQL, PL/SQL
-- **Cloud:** AWS (EC2), Private Cloud (TOTVS)
-- **Data Engineering:** Performance tuning, query optimization, migrations, data integrity
-- **IaC:** Terraform (learning and labs)
+- **3 database migrations** (2 to private cloud, 1 to AWS EC2 with HA/failover): up to ~60% lower infrastructure
+  cost and no more recurring outages.
+- **Performance tuning** end to end: e.g. a critical scheduling job from 9m40s to 5.7s.
+- **AI engineering toolkit on Claude Code**: skills, hooks and multi-agent workflows for planning, testing, code
+  review, security review and documentation, adopted by the IT team.
+- **Event-driven automation** with n8n and Node.js integrating the ERP, help desk, Discord and WhatsApp.
+- **BI platform** (Node.js, React, PostgreSQL) on ERP data for finance, logistics and sales.
 
-## 📚 Currently Learning
-- Infrastructure as Code with Terraform
-- AWS best practices for high availability and cost optimization
-- Modern data engineering architectures
+## Open-source projects
 
-## 🌍 Open To
-International remote opportunities as a **Senior SQL Developer / Database Engineer**
-focused on scalable and reliable data platforms.
+| Project | What it shows |
+|---|---|
+| [**claude-code-project-flow**](https://github.com/gguirocha/claude-code-project-flow) | Claude Code plugin for stage-gated delivery: PRD, gates, independent reviews, security pass, first-real-use check, and a hook that stops the agent from reading secrets. Tested, zero dependencies. |
+| [**n8n-ai-ticket-triage**](https://github.com/gguirocha/n8n-ai-ticket-triage) | n8n + Claude workflow that triages help desk tickets with structured output, prompt-injection containment and human fallback. Logic unit-tested outside n8n. |
+
+## Stack
+
+**Databases:** Oracle (PL/SQL), SQL Server (T-SQL), PostgreSQL · **AI:** LLM agents, Claude Code, prompt & context
+engineering · **Automation:** n8n, Node.js · **Web:** React, REST APIs, C# · **Cloud:** AWS (EC2), Docker, Linux ·
+**Learning:** Terraform
+
+## Publication
+
+*Cloud Computing: migrating a database to a virtualized environment in a construction steel trading company*,
+FACIT Business and Technology Journal, 2023 (in Portuguese).
+[Read it](https://revistas.faculdadefacit.edu.br/index.php/JNT/article/view/2651)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/guilherme-rocha-data)
