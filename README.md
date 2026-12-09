@@ -21,6 +21,7 @@ tuning, cloud migrations, and the bots, dashboards and AI tooling the IT team us
 
 | Project | What it shows |
 |---|---|
+| [**erp-agent-bench**](https://github.com/gguirocha/erp-agent-bench) | Benchmark of text-to-SQL agents on a synthetic ERP with 13 real-world finance traps. Claude Sonnet and Haiku, 6 context scenarios, 3 runs: a current business-rules doc takes both to 100% (raw schema: 25–33%), a stale doc makes errors silent, and a gold layer survives the drift. |
 | [**claude-code-project-flow**](https://github.com/gguirocha/claude-code-project-flow) | Claude Code plugin for stage-gated delivery: PRD, gates, independent reviews, security pass, first-real-use check, and a hook that stops the agent from reading secrets. Tested, zero dependencies. |
 | [**n8n-ai-ticket-triage**](https://github.com/gguirocha/n8n-ai-ticket-triage) | n8n + Claude workflow that triages help desk tickets with structured output, prompt-injection containment and human fallback. Logic unit-tested outside n8n. |
 | [**job-radar**](https://github.com/gguirocha/job-radar) | Local daily digest of remote jobs from six public boards: region filter, transparent 0-100 score, and an optional Claude review (fit analysis + cover-letter drafts) run with no tools and a sanitized answer. Never auto-applies. Zero dependencies. |
